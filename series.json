@@ -1,0 +1,45 @@
+{
+  "id": "your-series-title",
+  "title": "Your Series Title",
+  "year": 2026,
+  "genres": ["Drama"],
+  "rating": "PG",
+  "description": "Write a short synopsis.",
+  "poster": "",
+  "banner": "",
+  "added": "2026-12-30",
+  "featured": false,
+  "rights": {
+    "basis": "owned",
+    "source": "Describe why ARIA has permission to distribute these episodes."
+  },
+  "seasons": [
+    {
+      "season": 1,
+      "episodes": [
+        {
+          "episode": 1,
+          "title": "Pilot",
+          "durationMinutes": 24,
+          "description": "Write an episode synopsis.",
+          "thumbnail": "",
+          "video": {
+            "url": "https://YOUR-VIDEO-HOST/path/s01e01.m3u8",
+            "format": "hls"
+          }
+        },
+        {
+          "episode": 2,
+          "title": "Episode Two",
+          "durationMinutes": 24,
+          "description": "Write an episode synopsis.",
+          "thumbnail": "",
+          "video": {
+            "url": "https://YOUR-VIDEO-HOST/path/s01e02.mp4",
+            "format": "mp4"
+          }
+        }
+      ]
+    }
+  ]
+}

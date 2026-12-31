@@ -1,0 +1,21 @@
+name: Report a broken video
+description: Report a VOD title or episode that no longer plays.
+title: "[Broken Link] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Movie or series title
+    validations:
+      required: true
+  - type: input
+    id: episode
+    attributes:
+      label: Season and episode (if applicable)
+  - type: textarea
+    id: issue
+    attributes:
+      label: What went wrong?
+      description: Describe the error and player. Never share passwords, account information, or private URLs.
+    validations:
+      required: true

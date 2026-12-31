@@ -1,0 +1,29 @@
+name: Request a TV series or episode
+description: Suggest authorized episodes or a series.
+title: "[TV Series] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Series title and release year
+    validations:
+      required: true
+  - type: textarea
+    id: episodes
+    attributes:
+      label: Episodes
+      description: List season, episode number, title, duration and authorized public HTTPS MP4 or HLS URL for each. Never submit credentials or subscription-only links.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Distribution permission and source
+      description: Explain ownership, license, or public-domain status.
+    validations:
+      required: true
+  - type: textarea
+    id: metadata
+    attributes:
+      label: Metadata
+      description: Series synopsis, genres, rating, and optional licensed artwork.

@@ -1,0 +1,35 @@
+name: Request a movie
+description: Suggest a movie ARIA is authorized to distribute.
+title: "[Movie] "
+body:
+  - type: input
+    id: title
+    attributes:
+      label: Movie title
+    validations:
+      required: true
+  - type: input
+    id: year
+    attributes:
+      label: Release year
+    validations:
+      required: true
+  - type: input
+    id: stream
+    attributes:
+      label: Authorized public HTTPS MP4 or HLS URL
+      description: Do not submit protected, subscription-only, private or credential-bearing links.
+    validations:
+      required: true
+  - type: textarea
+    id: rights
+    attributes:
+      label: Distribution permission and source
+      description: Explain ownership, license, or public-domain status. Include an authoritative reference when available.
+    validations:
+      required: true
+  - type: textarea
+    id: metadata
+    attributes:
+      label: Metadata
+      description: Synopsis, genre, duration, and optional licensed artwork URL.

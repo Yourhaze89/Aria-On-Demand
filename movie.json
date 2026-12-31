@@ -1,0 +1,21 @@
+{
+  "id": "your-movie-title",
+  "title": "Your Movie Title",
+  "year": 2026,
+  "genres": ["Drama"],
+  "rating": "PG",
+  "durationMinutes": 90,
+  "description": "Write a short synopsis.",
+  "poster": "",
+  "banner": "",
+  "added": "2026-12-30",
+  "featured": false,
+  "rights": {
+    "basis": "owned",
+    "source": "Describe why ARIA has permission to distribute this video."
+  },
+  "video": {
+    "url": "https://YOUR-VIDEO-HOST/path/movie.mp4",
+    "format": "mp4"
+  }
+}
