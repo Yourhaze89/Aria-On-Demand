@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/aria-logo.webp" width="500">
+  <img src="aria-logo.webp" width="500">
 </div>
 
 # ARIA on Demand
