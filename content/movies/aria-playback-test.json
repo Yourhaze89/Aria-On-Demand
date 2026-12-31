@@ -1,0 +1,21 @@
+{
+  "id": "aria-playback-test",
+  "title": "ARIA Playback Test",
+  "year": 2026,
+  "genres": ["Test"],
+  "rating": "",
+  "durationMinutes": 1,
+  "description": "Official ARIA on Demand playback test.",
+  "poster": "",
+  "banner": "",
+  "added": "2026-12-30",
+  "featured": false,
+  "rights": {
+    "basis": "owned",
+    "source": "Original test video created for ARIA on Demand."
+  },
+  "video": {
+    "url": "https://raw.githubusercontent.com/Yourhaze89/Aria-On-Demand/main/aria-playback-test.mp4",
+    "format": "mp4"
+  }
+}
