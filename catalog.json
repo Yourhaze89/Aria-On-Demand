@@ -1,4 +1,30 @@
 {
   "schemaVersion": 1,
-  "items": []
+  "items": [
+    {
+      "id": "big-buck-bunny",
+      "type": "movie",
+      "title": "Big Buck Bunny",
+      "year": 2008,
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "rating": "",
+      "description": "An animated short film about a kindhearted rabbit.",
+      "poster": "",
+      "banner": "",
+      "added": "2026-12-30",
+      "featured": false,
+      "rights": {
+        "basis": "open-license",
+        "source": "Copyright 2008 Blender Foundation. CC BY 3.0. https://peach.blender.org/about/"
+      },
+      "durationMinutes": 10,
+      "video": {
+        "url": "https://download.blender.org/peach/bigbuckbunny_movies/BigBuckBunny_320x180.mp4",
+        "format": "mp4"
+      }
+    }
+  ]
 }
